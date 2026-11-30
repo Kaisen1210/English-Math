@@ -749,7 +749,6 @@ const Game={r:0,qi:0,score:null,phase:'',tick:-1,out:[],resolved:false,winner:-1
       <p class="story">${['','','Hai','Ba','Bốn','Năm'][S.nteams]} đội ${TEAMS().slice(0,-1).map(tn).join(', ')} và ${tn(S.nteams-1)} đang đi dạo trên phố thì bị một chiếc <b>UFO</b> bắt cóc. Người ngoài hành tinh chỉ thả tự do cho đội giỏi <b>hình học không gian</b> nhất. Muốn về nhà, các đội phải vượt qua <b>4 vòng thử thách bằng tiếng Anh</b>.</p>
       <div class="bgrid">
         <div class="rules"><div class="rh">4 vòng chơi</div><ol class="rlist">${ROUNDS.map((R,i)=>`<li><b>${R.name}</b><span>${R.vi.replace(/^Vòng \d+ – /,'')} · ${R.questions.length} câu · ${this.roundMax(i)} điểm</span></li>`).join('')}</ol>
-          <div class="tot">Tổng tối đa: <b>${total} điểm</b></div></div>
         <div class="rules"><div class="rh">Cách tính điểm</div><ul>
           <li>Đội <b>giơ tay nhanh nhất</b> giành quyền trả lời.</li>
           <li>Đúng: <b>Dễ +${p.easy}</b> · <b>TB +${p.medium}</b> · <b>Khó +${p.hard}</b>.</li>
